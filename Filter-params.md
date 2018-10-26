@@ -1,5 +1,6 @@
-Welcome to the qhhelper-laravel52 wiki!
-`{
+
+***
+{
   //Order By
   "order_by": {
     field_key: "asc", // asc|desc
@@ -29,4 +30,5 @@ Welcome to the qhhelper-laravel52 wiki!
  "group_by":""
  "having_raw":"total_sales > 2500",
  "view": "pagination", // pagination | simple_pagination | report (Khi dung voi report thi khuyen khich phai co group by)
-}`
+}
+***
